@@ -3,6 +3,7 @@ FROM python:3.12-slim
 WORKDIR /srv/accessops
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
+    ACCESSOPS_ENFORCE_PAYWALL=1 \
     ACCESSOPS_DB_PATH=/srv/accessops/data/accessops.db
 
 ADD accessops_bundle.tar.gz /srv/accessops/
