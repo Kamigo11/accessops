@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: accessops-eu
+    runtime: docker
+    region: frankfurt
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: ACCESSOPS_DB_PATH
+        value: /srv/accessops/data/accessops.db
+      - key: STRIPE_FIXPACK_URL
+        value: https://buy.polar.sh/polar_cl_k7uLqV9zqQiFO6oB19zYVtjfURf7Kxd8tw5LW0XF20J
+      - key: STRIPE_MONITORING_URL
+        value: https://buy.polar.sh/polar_cl_PI1jsK2CiIwlkEFkODxfrUdoT3bKICCANYGym0gUQqn
+      - key: STRIPE_AGENCY_PARTNER_URL
+        value: https://buy.polar.sh/polar_cl_Lg0ppJHXzJtXeDGgz3Pj3kKCxOsXloM9fr4nN2C6Jvx
+      - key: STRIPE_AGENCY_SCALE_URL
+        value: https://buy.polar.sh/polar_cl_p9efAXccgVTOsy34edqMXAwi79yQH1QpKMABq4Z2XGb
